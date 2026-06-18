@@ -1,0 +1,6 @@
+@GuinchoCheck.Api_HostAddress = http://localhost:5250
+
+GET {{GuinchoCheck.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
